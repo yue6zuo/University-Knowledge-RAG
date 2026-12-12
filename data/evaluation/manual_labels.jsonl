@@ -1,0 +1,20 @@
+{"id":"Q01","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q02","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q03","answer_correct":true,"citation_supported":false,"note":"引用字幕在“另外一个部分”处截断，未说明该部分是指针。"}
+{"id":"Q04","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q05","answer_correct":false,"citation_supported":true,"note":"只给出 enqueue/dequeue 名称，未说明分别是插入、删除。"}
+{"id":"Q06","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q07","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q08","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q09","answer_correct":false,"citation_supported":false,"note":"将小顶堆的父子大小关系写反。"}
+{"id":"Q10","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q11","answer_correct":false,"citation_supported":false,"note":"回答末句与“连成一片”的描述冲突，且引用未支持末句。"}
+{"id":"Q12","answer_correct":false,"citation_supported":false,"note":"将边值一概写成 1/0，引用字幕不支持这些细节。"}
+{"id":"Q13","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q14","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q15","answer_correct":true,"citation_supported":false,"note":"引用仅支持横向扩展，未完整支持队列和层次访问。"}
+{"id":"Q16","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q17","answer_correct":true,"citation_supported":true,"note":""}
+{"id":"Q18","answer_correct":true,"citation_supported":false,"note":"回答核心正确，但引用示例未说明通过比较确定插入位置。"}
+{"id":"Q19","answer_correct":true,"citation_supported":true,"note":"回答未明确补充等于支点的元素放右侧。"}
+{"id":"Q20","answer_correct":false,"citation_supported":true,"note":"漏答时间的数量级；引用字幕支持参考答案。"}

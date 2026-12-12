@@ -1,0 +1,30 @@
+{"id":"Q01","question":"数据结构主要研究什么？","answerable":true,"reference_answer":"研究如何在计算机中有效地存储和组织数据。","evidence_ids":["DF407FDEEFB11E9E9C33DC5901307461_chunk_002"]}
+{"id":"Q02","question":"基于数组的顺序表怎样存储数据元素？","answerable":true,"reference_answer":"建立数组，让列表元素在内存中依次连续存放。","evidence_ids":["BA6ACAA9FFAF5EB59C33DC5901307461_chunk_002"]}
+{"id":"Q03","question":"链表结点包含哪两部分？","answerable":true,"reference_answer":"存储的数据元素和用于连接下一结点的指针。","evidence_ids":["3F77F7D3035284939C33DC5901307461_chunk_002"]}
+{"id":"Q04","question":"栈的后进先出是什么意思？","answerable":true,"reference_answer":"最后进入栈的数据会最先被取出。","evidence_ids":["1052DCBB149C23609C33DC5901307461_chunk_003"]}
+{"id":"Q05","question":"队列中的入队和出队分别是什么操作？","answerable":true,"reference_answer":"向队列插入数据叫入队，从队列删除数据叫出队。","evidence_ids":["9713CEFBF66D02B79C33DC5901307461_chunk_005"]}
+{"id":"Q06","question":"一棵非空二叉树由哪些部分构成？","answerable":true,"reference_answer":"由根结点以及相互不相交的左子树和右子树构成。","evidence_ids":["D79036C2550DC5289C33DC5901307461_chunk_009"]}
+{"id":"Q07","question":"二叉树的先序遍历按什么顺序访问？","answerable":true,"reference_answer":"先访问根结点，再先序遍历左子树，最后先序遍历右子树。","evidence_ids":["F7241D0F618A13409C33DC5901307461_chunk_003"]}
+{"id":"Q08","question":"课程中的二叉查找树对左右子树结点的值有什么要求？","answerable":true,"reference_answer":"左子树结点的值小于当前结点，右子树结点的值大于或等于当前结点。","evidence_ids":["E674420FEE1D5C239C33DC5901307461_chunk_003"]}
+{"id":"Q09","question":"小顶堆中父结点和孩子结点的值有什么关系？","answerable":true,"reference_answer":"每个结点的值小于或等于其孩子结点的值。","evidence_ids":["F9F0E76E942220829C33DC5901307461_chunk_002"]}
+{"id":"Q10","question":"什么是哈希冲突？","answerable":true,"reference_answer":"两个不同关键字经哈希函数映射到同一个地址时发生冲突。","evidence_ids":["92A2723F9FE45C789C33DC5901307461_chunk_002"]}
+{"id":"Q11","question":"线性探测策略容易带来什么聚集问题？","answerable":true,"reference_answer":"元素容易在哈希表中聚集在一起，从而加剧冲突。","evidence_ids":["3E4BFEE23562EFED9C33DC5901307461_chunk_001","3E4BFEE23562EFED9C33DC5901307461_chunk_002"]}
+{"id":"Q12","question":"邻接矩阵怎样表示图中的边？","answerable":true,"reference_answer":"用 V×V 的二维数组表示图，数组元素记录顶点之间连边的权重。","evidence_ids":["014474237C2E955A9C33DC5901307461_chunk_001"]}
+{"id":"Q13","question":"邻接表怎样表示一个顶点的连边？","answerable":true,"reference_answer":"为每个顶点用一条链表表示与它相关联的连边。","evidence_ids":["0A767FFD7DAF4BF69C33DC5901307461_chunk_001"]}
+{"id":"Q14","question":"深度优先遍历的基本方向是什么？","answerable":true,"reference_answer":"在遍历过程中尽可能往深处走。","evidence_ids":["C0F6859B060558579C33DC5901307461_chunk_004"]}
+{"id":"Q15","question":"广度优先遍历为什么使用队列？","answerable":true,"reference_answer":"借助队列记录已接触到的顶点，以便由近及远、一层一层地访问。","evidence_ids":["82DFF075BA49D2A79C33DC5901307461_chunk_004"]}
+{"id":"Q16","question":"拓扑排序得到的序列叫什么？","answerable":true,"reference_answer":"拓扑排序序列。","evidence_ids":["AE5BA355F51EF1139C33DC5901307461_chunk_005"]}
+{"id":"Q17","question":"Dijkstra 算法初始化时，源点到自己的最短路径长度是多少？","answerable":true,"reference_answer":"源点到自己的最短路径长度为 0，因此 D[s] 初始化为 0。","evidence_ids":["1A84F18224A7FDDF9C33DC5901307461_chunk_002"]}
+{"id":"Q18","question":"插入排序如何确定新元素的位置？","answerable":true,"reference_answer":"将新元素与已有元素比较，确定合适的插入位置并插入。","evidence_ids":["91E7EA5ED76572B99C33DC5901307461_chunk_002"]}
+{"id":"Q19","question":"快速排序使用支点划分序列时，较小和较大的元素分别放在哪里？","answerable":true,"reference_answer":"比支点小的元素放在左侧，大于或等于支点的元素放在右侧。","evidence_ids":["9F22782C8E1AD6089C33DC5901307461_chunk_005"]}
+{"id":"Q20","question":"渐进分析主要关注算法运行时间的哪些方面？","answerable":true,"reference_answer":"关注时间的数量级，以及时间随问题规模 n 变化的趋势。","evidence_ids":["BFE8477A7E2503289C33DC5901307461_chunk_004"]}
+{"id":"Q21","question":"这门课的期末考试日期是哪天？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q22","question":"授课老师的电子邮箱是什么？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q23","question":"这门课教材的 ISBN 是多少？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q24","question":"这门课有多少学分？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q25","question":"这门课的期末成绩占比是多少？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q26","question":"这门课的线下上课地点在哪间教室？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q27","question":"这门课下一次直播是什么时间？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q28","question":"这门课的 QQ 群号码是什么？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q29","question":"这门课作业提交的网址是什么？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}
+{"id":"Q30","question":"授课老师的办公室在哪里？","answerable":false,"reference_answer":"现有课程资料不足，无法依据这些字幕回答。","evidence_ids":[]}

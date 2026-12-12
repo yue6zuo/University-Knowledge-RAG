@@ -1,0 +1,15 @@
+{
+  "total": 30,
+  "answerable": 20,
+  "should_refuse": 10,
+  "retrieval_hit_at_5": 17,
+  "evidence_pool_hit": 19,
+  "cited_gold_evidence": 10,
+  "explicit_refusal_correct": 10,
+  "status_counts": {
+    "answered": 11,
+    "refused": 13,
+    "verification_failed": 6
+  },
+  "note": "证据 ID 命中不等于回答正确；请人工核对 manual_* 两项。"
+}

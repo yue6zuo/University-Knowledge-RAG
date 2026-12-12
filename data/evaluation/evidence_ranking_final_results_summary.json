@@ -1,0 +1,15 @@
+{
+  "total": 3,
+  "answerable": 2,
+  "should_refuse": 1,
+  "retrieval_hit_at_5": 2,
+  "evidence_pool_hit": 2,
+  "cited_gold_evidence": 2,
+  "explicit_refusal_correct": 0,
+  "status_counts": {
+    "related_sources": 2,
+    "verification_failed": 1
+  },
+  "related_sources": 2,
+  "note": "按重排后的证据计算命中。拆分片段按父块匹配旧标注，仍需核对实际原文。"
+}
